@@ -1,0 +1,5 @@
+out/
+*.class
+saves/*.properties
+saves/save.tmp
+.vscode/
